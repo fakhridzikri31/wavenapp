@@ -16,9 +16,9 @@
 
 ## 🛠️ Teknologi yang Digunakan
 
-* **Frontend:** *(Isi framework yang digunakan, contoh: React Native / Flutter / Vue.js / React.js)*
-* **Backend:** *(Isi teknologi backend, contoh: Node.js / Laravel / Express / Firebase)*
-* **Database:** *(Isi database, contoh: PostgreSQL / MySQL / MongoDB)*
+* **Frontend:** *Vite.js, Tailwind CSS*
+* **Backend:** *Laravel*
+* **Database:** *MySQL*
 
 ---
 
@@ -33,4 +33,4 @@ Pastikan Anda telah menginstal software berikut di perangkat Anda:
 
 1. **Clone repositori ini:**
    ```bash
-   git clone [https://github.com/username-anda/wavenmoment-app.git](https://github.com/username-anda/wavenmoment-app.git)
+   git clone [[https://github.com/username-anda/wavenmoment-app.git](https://github.com/username-anda/wavenmoment-app.git](https://github.com/fakhridzikri31/wavenapp.git)
